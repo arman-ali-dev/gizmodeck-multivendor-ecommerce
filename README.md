@@ -101,7 +101,7 @@
 
 ### Product Detail
 
-![Product Detail](screenshots/product-detail.png)
+![Product Detail](screenshots/product-details.png)
 
 ### Cart
 
@@ -116,7 +116,7 @@
 ![Checkout](screenshots/checkout.png)
 ![Checkout](screenshots/stripe-payment.png)
 
-### 📬 Order Tracking
+### Order Tracking
 
 ![Orders](screenshots/order-tracking.png)
 
